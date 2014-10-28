@@ -50,3 +50,5 @@ Below is a similar build system to what comes out of the box with OmniSharpSubli
 Press CMD+B to build the solution and see the output in the console. Press F4 to open the file where there is an error. Shift+F4 to go backwards through the error list.
 
 Using the Command Palette, type Build and you will see the options to build, clean and rebuild also!!
+
+![Build](http://i.imgur.com/j4y5qCv.png)
