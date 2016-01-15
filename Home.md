@@ -2,4 +2,4 @@
 
 ### [[Build Systems]]
 
-### [[OmniSharpSublime.sublime Reference]]
+### [[OmniSharpSublime.sublime-settings Reference]]
